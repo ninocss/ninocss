@@ -4,10 +4,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ninocss&label=Profile views&color=0e75b6&style=flat" alt="ninocss" /> </p>
 
-- 🔭 I'm currently working on **Untis+**
-
-- 👨‍💻 All of my projects are available at **[https://ninoio.gay](https://ninoio.gay)**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/ninocss" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="ninocss" height="30" width="40" /></a>
